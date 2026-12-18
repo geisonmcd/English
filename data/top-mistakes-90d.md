@@ -1,6 +1,6 @@
 # Top mistakes (last 90 days)
 
-Generated: 2026-12-17 · window: 90 days · source: `data/mistakes.jsonl`
+Generated: 2026-12-18 · window: 90 days · source: `data/mistakes.jsonl`
 
 | Rank | Pattern | Count | Severity | Last seen | Correct form | Rule |
 |-----:|---------|------:|----------|-----------|--------------|------|
